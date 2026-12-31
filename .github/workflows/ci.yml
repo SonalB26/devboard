@@ -15,8 +15,8 @@ jobs:
         - name: "Docker steps  [log in]"
           uses: docker/login-action@v4
           with:
-            username: ${{ vars.HUB_USER }}
-            password: ${{ secrets.HUB_PAT }}
+            username: ${{ vars.DOCKERHUB_USERNAME }}
+            password: ${{ secrets.DOCKERHUB_TOKEN }}
 
 
         
